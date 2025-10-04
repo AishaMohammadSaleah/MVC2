@@ -1,0 +1,15 @@
+﻿@model Category
+
+<form method="post" action="/categories/Store" >
+    <div class="mb-3">
+        <label for="CategoryName" class="form-label">Category Name</label>
+        <input type="text" id="CategoryName" class="form-control" placeholder="Enter Category Name" name="name" value="@Model.Name">
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label for="CategoryDes" class="form-label">Category Description</label>
+        <input type="text" id="CategoryDes" class="form-control" placeholder="Enter description" name="description" value="@Model.Description">
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-outline-primary">Create</button>
+</form>

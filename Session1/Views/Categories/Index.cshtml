@@ -1,0 +1,24 @@
+﻿<!Doctype html>
+<html>
+<head>
+
+</head>
+<body>
+    <h1> Disply All Categories </h1>
+    <a href="/Categories/Create" class="p-3"> Create New Category</a>
+
+    <ul class="p-3">
+        @foreach (var category in Model)
+        {
+            <li>
+                @category.Name
+                <a href="/Categories/Details/@category.Id" class="btn btn-outline-secondary" > Details</a>
+                <a href="/Categories/Delete/@category.Id" class="btn btn-outline-danger"> Delete</a>
+                <a href="/Categories/Edit/@category.Id" class="btn btn-outline-success"> Edit</a>
+            </li>
+        }
+    </ul>
+</body>
+</html>
+
+
